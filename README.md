@@ -2,6 +2,8 @@
 
 Aplicação web acadêmica para gerenciamento de lojas. O sistema permite controlar produtos, categorias, fornecedores e vendas, além de acompanhar indicadores em um painel administrativo. Um usuário pode cadastrar e alternar entre diferentes lojas; os dados operacionais são separados por loja.
 
+#Integrantes: Gabriel Sbruzzi e Vinicius Dias
+
 ## 1. Funcionalidades
 
 - Login com autenticação JWT e senhas protegidas com bcrypt.
